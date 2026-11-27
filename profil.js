@@ -20,6 +20,7 @@
     }
     // Tautan CV: dua versi (AI dan Riset & Museum), dua bahasa
     var dd = document.querySelector('#availability a[href="cv.pdf"]');
+    if (dd) dd.textContent = 'AI Data Evaluator CV (PDF)';
     if (dd && !document.getElementById('cv-lain')) {
       var box = el('span', ''); box.id = 'cv-lain';
       [['cv-heritage.pdf', 'Research & Heritage CV'], ['cv-id.pdf', 'CV (Bahasa Indonesia)'], ['cv-heritage-id.pdf', 'CV Riset & Museum (ID)']].forEach(function (c) {
